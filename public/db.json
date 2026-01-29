@@ -1,0 +1,14 @@
+{
+  "books": [
+    {
+      "id": "5",
+      "title": "Rich Dad Poor Dad",
+      "author": "Robert T. Kiyosaki",
+      "language": "English",
+      "price": 399,
+      "book_description": "A personal finance book that explains money management and investment concepts.",
+      "book_publish_date": "1997-04-01",
+      "total_parts": 1
+    }
+  ]
+}
